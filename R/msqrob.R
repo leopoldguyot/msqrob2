@@ -280,7 +280,7 @@ msqrobLmer <- function(y,
 
   #Select only the relevant columns
   data <- data[,colnames(data) %in% all.vars(formula), drop = FALSE]
-
+  colnames(y) <- NULL
   y <- split.data.frame(y, featureGroups)
 
   if (ridge == TRUE){
